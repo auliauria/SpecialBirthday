@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You — June 29</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&family=Cinzel+Decorative:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="stars-canvas"></canvas>
+<button id="secret-btn" title="..."></button>
+
+<!-- COUNTDOWN -->
+<div id="countdown-screen">
+  <p class="mystery-label">✦ Something is coming for you ✦</p>
+  <div class="mystery-orb"><span class="orb-key">🗝️</span></div>
+  <h1 class="mystery-title">A secret is being<br>prepared for someone special</h1>
+  <p class="mystery-subtitle">The stars are aligning... June 29 holds the answer.</p>
+  <div class="countdown-wrap">
+    <div class="cd-box">
+      <div class="cd-digit" id="cd-days">00</div><span class="cd-label">Days</span>
+    </div>
+    <div class="cd-box">
+      <div class="cd-digit" id="cd-hours">00</div><span class="cd-label">Hours</span>
+    </div>
+    <div class="cd-box">
+      <div class="cd-digit" id="cd-mins">00</div><span class="cd-label">Mins</span>
+    </div>
+    <div class="cd-box">
+      <div class="cd-digit" id="cd-secs">00</div><span class="cd-label">Secs</span>
+    </div>
+  </div>
+  <p class="mystery-hint">"Stars don't reveal their names until the moment is exactly right..."</p>
+</div>
+
+<!-- REVEAL OVERLAY -->
+<div id="reveal-overlay">
+  <div class="reveal-text" id="reveal-text">UNLOCKING...</div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="main-content">
+  <div class="confetti-area" id="confetti-area"></div>
+
+  <section class="hero">
+    <p class="hero-eyebrow">✦ June 29 · The Secret is Finally Revealed ✦</p>
+    <div class="hero-number">25</div>
+    <div class="hero-name">A N G E L</div>
+    <h1 class="hero-title">Feliz Cumpleaños,<br><em>mi amor del universo</em></h1>
+    <p class="hero-subtitle">Happy 25th Birthday — you are the universe's most beautiful secret</p>
+    <p class="scroll-hint">↓ scroll to explore your surprise ↓</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- 25 REASONS -->
+  <section class="section appear">
+    <p class="section-label">✦ The 25 Keys ✦</p>
+    <h2 class="section-title"><em>25 Reasons</em> I Love Angel</h2>
+    <p class="section-desc">25 razones por las que amo a Angel — tap each lock to reveal a secret</p>
+    <p class="reason-progress" id="progress-text">0 / 25 unlocked</p>
+    <div class="reasons-grid" id="reasons-grid"></div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- GAME -->
+  <section class="section appear">
+    <p class="section-label">✦ Constellation Hunt ✦</p>
+    <h2 class="section-title">Catch <em>Angel's</em> Stars</h2>
+    <p class="section-desc">Las estrellas de Angel cayeron del cielo — catch them in the right order!</p>
+    <div class="game-shell" id="game-shell">
+
+      <div id="game-intro">
+        <p class="game-intro-title">🌌 The ANGEL Constellation Hunt</p>
+        <p class="game-intro-sub">The night sky hid 5 letters — only you can collect them.</p>
+        <p class="game-intro-rule">
+          Stars will fall carrying letters of <strong style="color:var(--vio-light);">A · N · G · E · L</strong>.<br>
+          Catch them <em>in order</em> before they disappear from the sky.<br>
+          But beware — <em>decoy stars</em> carry wrong letters to trick you!<br>
+          Tap wrong → lose a life 💜 &nbsp;·&nbsp; Catch all 5 → unlock Angel's true constellation.
+        </p>
+        <div class="letters-needed">
+          <div class="needed-letter" id="nl-A">A</div>
+          <div class="needed-letter" id="nl-N">N</div>
+          <div class="needed-letter" id="nl-G">G</div>
+          <div class="needed-letter" id="nl-E">E</div>
+          <div class="needed-letter" id="nl-L">L</div>
+        </div>
+        <button class="start-btn" onclick="startGame()">✦ Begin the Hunt ✦</button>
+      </div>
+
+      <div id="game-play" style="display:none;">
+        <div class="game-status-bar">
+          <span>Next star: <span class="next-target" id="next-target">A</span></span>
+          <span id="score-disp">0 / 5 caught</span>
+        </div>
+        <div class="timer-bar-wrap">
+          <div class="timer-bar" id="timer-bar"></div>
+        </div>
+        <div class="game-lives">
+          <div class="life-dot" id="life-0"></div>
+          <div class="life-dot" id="life-1"></div>
+          <div class="life-dot" id="life-2"></div>
+        </div>
+        <div id="game-arena"></div>
+        <div class="letters-needed" style="margin-top:1rem;">
+          <div class="needed-letter" id="pl-A">A</div>
+          <div class="needed-letter" id="pl-N">N</div>
+          <div class="needed-letter" id="pl-G">G</div>
+          <div class="needed-letter" id="pl-E">E</div>
+          <div class="needed-letter" id="pl-L">L</div>
+        </div>
+        <p style="font-size:.7rem;color:rgba(245,237,216,.28);margin-top:.5rem;font-style:italic;">Only tap the glowing
+          violet stars — in order A → N → G → E → L</p>
+      </div>
+
+      <div id="game-result-panel">
+        <div class="result-icon" id="r-icon">🌟</div>
+        <div class="result-title" id="r-title">You did it!</div>
+        <p class="result-sub" id="r-sub">The stars have spoken.</p>
+        <div id="traits-container"></div>
+        <button class="start-btn" onclick="resetGame()">Play Again ✦</button>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- LETTER -->
+  <section class="section appear">
+    <p class="section-label">✦ For Your Eyes Only ✦</p>
+    <h2 class="section-title">A <em>Letter</em> For Angel</h2>
+    <p class="section-desc">Una carta escrita con el corazón — solo para ti, Angel</p>
+    <div class="letter-wrap">
+      <div class="letter-seal">💌</div>
+      <p class="letter-date">June 29 — The Day Angel Turns 25</p>
+      <div class="letter-body" id="letter-body"></div>
+      <div class="letter-sign" id="letter-sign" style="display:none;">
+        — Con todas mis estrellas y secretos,<br>
+        <em>Tu persona favorita en el universo</em> 🌙
+      </div>
+    </div>
+  </section>
+
+  <section class="footer-section appear">
+    <span class="footer-heart">💛</span>
+    <p class="footer-msg">"Twenty-five looks breathtaking on you, Angel.<br><em>Veinticinco te queda perfectamente, mi
+        cielo."</em></p>
+    <p class="footer-small">✦ made with infinite love · para Angel · siempre ✦</p>
+  </section>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
