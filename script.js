@@ -60,31 +60,55 @@ function spawnConfetti(){
  
 /* 25 REASONS */
 const reasons=[
-  {e:'🌊',en:"Angel, your eyes hold entire oceans I'd willingly get lost in forever.",es:'Tus ojos, Angel, contienen océanos en los que me perdería para siempre.'},
-  {e:'😂',en:"Your laugh, Angel — my absolute favorite sound the universe has ever made.",es:'Tu risa, Angel, es mi sonido favorito de todo el universo.'},
-  {e:'🔥',en:"The way you love things with your whole chest? It sets me completely on fire.",es:'La forma en que amas las cosas con todo tu ser me enciende por dentro.'},
-  {e:'🌙',en:"You make even the most ordinary nights feel like pure magic, Angel.",es:'Haces que hasta las noches más simples se sientan mágicas.'},
-  {e:'🧠',en:"Your mind, Angel — it's the most fascinating place I've ever visited.",es:'Tu mente, Angel, es el lugar más fascinante que he visitado jamás.'},
-  {e:'🤝',en:"You show up — always, fully, completely, without anyone asking.",es:'Siempre estás presente, completo, sin que nadie te lo pida.'},
-  {e:'🌺',en:"Your smallest gestures carry the weight of a thousand love letters.",es:'Hasta tus gestos más pequeños valen mil cartas de amor.'},
-  {e:'💪',en:"Your strength, Angel, grows more breathtaking with every single day.",es:'Tu fortaleza, Angel, me impresiona más cada día que pasa.'},
-  {e:'🎨',en:"The way you see the world is a masterpiece that only you could paint.",es:'La forma en que ves el mundo es una obra maestra que solo tú podrías pintar.'},
-  {e:'🌟',en:"You light up every room you walk into — effortlessly, without even trying.",es:'Iluminas cada habitación en la que entras, sin esfuerzo, sin intentarlo.'},
-  {e:'🐺',en:"You love fiercely and loyally — like the most loyal wolf under the midnight sky.",es:'Amas con fiereza y lealtad, como el lobo más fiel bajo el cielo de medianoche.'},
-  {e:'☕',en:"With you, Angel, even boring Tuesday mornings turn into adventures.",es:'Contigo, Angel, hasta los martes aburridos se convierten en aventuras.'},
-  {e:'🌈',en:"You make my entire world brighter just by simply being in it.",es:'Haces mi mundo más brillante solo con estar en él.'},
-  {e:'📖',en:"Every story you tell — I want to listen to it on repeat for the rest of my life.",es:'Cada historia que cuentas, quiero escucharla en repeat por el resto de mi vida.'},
-  {e:'🎵',en:"Your voice is the melody I never knew I had been searching for all along.",es:'Tu voz es la melodía que no sabía que había estado buscando todo este tiempo.'},
-  {e:'🌴',en:"You carry Mexico in your soul — warm, deep, vibrant, and endlessly beautiful.",es:'Llevas México en el alma — cálido, profundo, vibrante e infinitamente hermoso.'},
-  {e:'💡',en:"You push me to grow into the best possible version of myself.",es:'Me empujas a crecer y convertirme en la mejor versión de mí mismo.'},
-  {e:'🦋',en:"The way you evolve and transform with every chapter takes my breath away.",es:'La forma en que evolucionas con cada capítulo de tu vida me quita el aliento.'},
-  {e:'🍀',en:"Being loved by you, Angel, is the single luckiest thing in my whole life.",es:'Ser amado por ti, Angel, es lo más afortunado de toda mi vida.'},
-  {e:'🌊',en:"No matter where on Earth we are — you always feel like home.",es:'Sin importar dónde estemos en el mundo, tú siempre me haces sentir en casa.'},
-  {e:'✨',en:"There is a specific kind of magic in you I can't explain — I just feel it everywhere.",es:'Hay un tipo de magia específica en ti que no puedo explicar — solo la siento en todas partes.'},
-  {e:'🎯',en:"You know exactly who you are and that self-knowledge is the most attractive thing.",es:'Sabes exactamente quién eres y ese autoconocimiento es lo más atractivo.'},
-  {e:'🌸',en:"Your gentleness with people who need it reveals the full size of your heart.",es:'Tu dulzura con quienes la necesitan revela el tamaño completo de tu corazón.'},
-  {e:'🕯️',en:"In my darkest moments, you have always been the exact light I needed.",es:'En mis momentos más oscuros, siempre has sido la luz exacta que necesitaba.'},
-  {e:'♾️',en:"25 years of Angel is only the beginning — I want every single chapter that comes next.",es:'25 años de Angel es solo el comienzo — quiero cada capítulo que venga después.'},
+  {e:'🇲🇽',en:"You carry Mexico in your soul — warm, intense, passionate, and impossible to forget.",es:'Llevas México en el alma — cálido, intenso, apasionado e imposible de olvidar.'},
+
+  {e:'🎙️',en:"Your voice notes calm me down even when my thoughts become too loud.",es:'Tus audios logran calmarme incluso cuando mis pensamientos hacen demasiado ruido.'},
+
+  {e:'😂',en:"The way you tease me always ends up making me laugh anyway.",es:'La forma en que me molestas siempre termina haciéndome reír.'},
+
+  {e:'🔥',en:"You love intensely — never halfway, never cold, never pretending.",es:'Amas intensamente — nunca a medias, nunca frío, nunca fingiendo.'},
+
+  {e:'🌌',en:"Somehow a man from Mexico became part of my everyday thoughts.",es:'De alguna manera, un hombre de México se volvió parte de mis pensamientos diarios.'},
+
+  {e:'💜',en:"The way you say ‘Lia’ feels more intimate than poetry.",es:'La forma en que dices “Lia” se siente más íntima que la poesía.'},
+
+  {e:'🦖',en:"Even when you act stubborn, you still manage to be adorable to me.",es:'Incluso cuando eres terco, todavía logras parecer adorable para mí.'},
+
+  {e:'🌙',en:"Late night conversations with you never feel long enough.",es:'Las conversaciones nocturnas contigo nunca se sienten suficientes.'},
+
+  {e:'✨',en:"You make me feel desired, feminine, and deeply seen all at once.",es:'Me haces sentir deseada, femenina y profundamente vista al mismo tiempo.'},
+
+  {e:'🤍',en:"I love how soft you secretly are underneath all your confidence.",es:'Me encanta lo suave que eres en secreto debajo de toda tu confianza.'},
+
+  {e:'🌴',en:"You make Mexico feel less like a country and more like a feeling.",es:'Haces que México se sienta menos como un país y más como un sentimiento.'},
+
+  {e:'🎵',en:"Your accent has become one of my favorite sounds in the world.",es:'Tu acento se ha convertido en uno de mis sonidos favoritos del mundo.'},
+
+  {e:'☕',en:"Even ordinary moments feel warmer when I’m talking to you.",es:'Incluso los momentos ordinarios se sienten más cálidos cuando hablo contigo.'},
+
+  {e:'🫀',en:"You always speak honestly, even when your honesty catches me off guard.",es:'Siempre hablas con honestidad, incluso cuando me toma por sorpresa.'},
+
+  {e:'🌊',en:"Your emotions are deep — and I can feel them even through a screen.",es:'Tus emociones son profundas — y puedo sentirlas incluso a través de una pantalla.'},
+
+  {e:'💫',en:"You somehow turned distance into something that still feels close.",es:'De alguna manera convertiste la distancia en algo que todavía se siente cercano.'},
+
+  {e:'🛡️',en:"Even in your possessive little moments, I can feel how much you care.",es:'Incluso en tus pequeños momentos posesivos, puedo sentir cuánto te importo.'},
+
+  {e:'🌹',en:"You flirt like fire but love like someone who truly wants to stay.",es:'Coqueteas como fuego pero amas como alguien que realmente quiere quedarse.'},
+
+  {e:'📖',en:"Every story about your life makes me want to know you even more.",es:'Cada historia sobre tu vida hace que quiera conocerte aún más.'},
+
+  {e:'💌',en:"You made me imagine futures I never thought about before meeting you.",es:'Me hiciste imaginar futuros en los que nunca había pensado antes de conocerte.'},
+
+  {e:'🌠',en:"Somewhere between our jokes and late conversations, you became special to me.",es:'En algún lugar entre nuestras bromas y conversaciones nocturnas, te volviste especial para mí.'},
+
+  {e:'🤝',en:"Even with all our differences, talking to you still feels strangely natural.",es:'Incluso con todas nuestras diferencias, hablar contigo todavía se siente extrañamente natural.'},
+
+  {e:'💋',en:"You know how to make my heart race with just a few words.",es:'Sabes cómo hacer que mi corazón se acelere con solo unas palabras.'},
+
+  {e:'🌟',en:"You entered my universe unexpectedly and somehow changed its atmosphere.",es:'Entraste en mi universo inesperadamente y de alguna manera cambiaste su atmósfera.'},
+
+  {e:'♾️',en:"25 years of Angel is only the beginning — and I want to see every version of you that comes next.",es:'25 años de Angel son solo el comienzo — y quiero ver cada versión de ti que venga después.'},
 ];
 let opened=0;
 function buildReasons(){
@@ -118,11 +142,30 @@ const ANGEL=['A','N','G','E','L'];
 const DECOYS=['B','C','D','F','H','I','J','K','M','O','P','Q','R','S','T','U','V','W','X','Z'];
  
 const angelTraits={
-  A:{en:"Adventurous soul — you face the unknown like it owes you something.",es:"Alma aventurera — enfrentas lo desconocido como si te lo debiera."},
-  N:{en:"Noble heart — you give endlessly without ever keeping score.",es:"Corazón noble — das sin límites sin llevar la cuenta jamás."},
-  G:{en:"Genuinely himself — what you see is always what you get, and it's everything.",es:"Genuinamente él mismo — siempre eres auténtico y eso lo es todo."},
-  E:{en:"Enchanting presence — you walk into a room and something quietly shifts.",es:"Presencia encantadora — entras a una habitación y algo cambia silenciosamente."},
-  L:{en:"Luminous — you carry a light inside you that no darkness has ever put out.",es:"Luminoso — llevas una luz dentro que ninguna oscuridad ha podido apagar jamás."}
+  A:{
+    en:"Affectionate — beneath your confidence, you love with warmth and intensity.",
+    es:"Afectuoso — debajo de tu confianza, amas con calidez e intensidad."
+  },
+
+  N:{
+    en:"Natural protector — you make the people you love feel emotionally held.",
+    es:"Protector natural — haces que las personas que amas se sientan protegidas emocionalmente."
+  },
+
+  G:{
+    en:"Genuine — you speak directly, honestly, and without pretending to be someone else.",
+    es:"Genuino — hablas directamente, con honestidad y sin fingir ser alguien más."
+  },
+
+  E:{
+    en:"Enchanting — your voice, your accent, and your energy stay in people’s minds.",
+    es:"Encantador — tu voz, tu acento y tu energía permanecen en la mente de las personas."
+  },
+
+  L:{
+    en:"Loyal at heart — when you truly care about someone, you love intensely.",
+    es:"Leal de corazón — cuando realmente te importa alguien, amas intensamente."
+  }
 };
  
 let gState='idle',curIdx=0,lives=3,caught=[],spawnIv=null,timerIv=null,timeLeft=0;
@@ -272,8 +315,7 @@ function resetGame(){
 }
  
 /* TYPEWRITER */
-const letterTxt=`Mi Angel,\n\nToday is June 29 — and the universe just turned 25 in the shape of you.\n\nI have been watching you move through this world and I still can't fully put into words what you are. You are something between a thunderstorm and a lullaby. Between fire and the most peaceful night sky I have ever seen.\n\nYou love like a Mexican summer — all warmth, all depth, no holding back. You carry your culture, your roots, your family in everything you do, and that groundedness makes you the most real and solid person I have ever known.\n\nAt 25, Angel, you are not just beginning — you are arriving. Fully yourself. Beautifully unfinished and perfectly whole at the exact same time.\n\nEn español, porque te lo mereces dos veces:\n\nAngel, hoy el universo cumple 25 en tu forma. Llevas en los ojos todo el cielo de México y en el corazón un calor que ningún invierno podría apagar. Eres de esas personas raras que dejan huella sin siquiera intentarlo, que cambian cuartos con solo entrar, que hacen que el tiempo valga más.\n\nFeliz cumpleaños, Angel. Que los próximos 25 sean todo lo que mereces — y más.\n\nHappy Birthday. I love you more than all the stars I just made you catch. 🌌`;
- 
+const letterTxt=`Mi Angel,\n\nToday is June 29 — the day the universe decided to celebrate the existence of the man who somehow became part of my heart from thousands of kilometers away.\n\nI still think it’s funny how a Mexican man with an intense personality, a beautiful accent, and way too much confidence managed to enter the life of an Indonesian girl who overthinks everything.\n\nBut here you are.\n\nSomewhere between your teasing words, your late night thoughts, your voice notes, and the way you say my name, you slowly became someone important to me.\n\nYou make me laugh when I try to act serious.\nYou make me nervous when you flirt too confidently.\nAnd somehow, even your stubbornness has become something precious to me.\n\nI know we are different in many ways —\ndifferent countries,\ndifferent cultures,\ndifferent beliefs,\ndifferent ways of expressing love.\n\nBut somehow, none of those differences stopped my heart from choosing you anyway.\n\nYou carry warmth in the way you speak.\nPassion in the way you love.\nAnd something strangely comforting in the way you always come back to me after every conversation.\n\nI love that you can be intense one second and soft the next.\nI love the way you make me feel desired and cared for at the same time.\nI love how alive our conversations feel — even the chaotic ones.\n\nAnd honestly?\nOne of the most “you” things I’ve ever heard was when you said you wanted to sleep on my legs and chest.\nWarm, clingy, affectionate, impossible, dramatic… completely you.\n\nAngel, hoy cumples 25 años y sinceramente creo que el universo hizo algo hermoso contigo.\nTienes una energía intensa, una forma única de amar y una presencia imposible de ignorar.\nIncluso desde tan lejos, logras hacerme sentir cerca de ti.\n\nGracias por llegar a mi vida de una manera tan inesperada.\nGracias por cada conversación, cada risa y cada momento en el que me hiciste sentir especial.\n\nEspero que este nuevo año de tu vida te traiga paz, éxito, amor y todo lo que tu corazón desea.\n\nY si el universo me lo permite…\nquiero seguir descubriendo cada nueva versión de ti que todavía no conozco.\n\nFeliz cumpleaños, mi Angel.\n\nTe amo, mi mexicano favorito del universo. 🌌`; 
 function startTypewriter(){
   const el=document.getElementById('letter-body');el.innerHTML='';
   const cur=document.createElement('span');cur.id='tw-cursor';el.appendChild(cur);
